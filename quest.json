@@ -1,0 +1,145 @@
+[
+  {
+    "id": "forest-1",
+    "type": "collect-return",
+    "item": "star",
+    "count": 1,
+    "color": "#ffffff",
+    "positions": [[1570, 960]]
+  },
+  {
+    "id": "forest-2",
+    "type": "collect-return",
+    "item": "apple",
+    "count": 2,
+    "color": "#ffffff",
+    "positions": [
+      [1570, 960],
+      [1700, 680]
+    ]
+  },
+  {
+    "id": "unicorn-1",
+    "type": "collect-return",
+    "item": "gem",
+    "count": 3,
+    "color": "#ffffff",
+    "positions": [
+      [1570, 960],
+      [1700, 680],
+      [2090, 1020]
+    ]
+  },
+  {
+    "id": "forest-4",
+    "type": "collect-return",
+    "item": "butterfly",
+    "count": 4,
+    "color": "#ffffff",
+    "positions": [
+      [1620, 812],
+      [1700, 680],
+      [1860, 960],
+      [2090, 1020]
+    ]
+  },
+  {
+    "id": "forest-5",
+    "type": "collect-return",
+    "item": "flower",
+    "count": 5,
+    "color": "#ffffff",
+    "positions": [
+      [1590, 1090],
+      [1620, 1200],
+      [1760, 1310],
+      [2050, 1280],
+      [2090, 1020]
+    ]
+  },
+  {
+    "id": "forest-6",
+    "type": "collect-return",
+    "item": "heart",
+    "count": 6,
+    "color": "#ffffff",
+    "positions": [
+      [1620, 812],
+      [1700, 680],
+      [2140, 610],
+      [2160, 828],
+      [2090, 1020],
+      [1860, 960]
+    ]
+  },
+  {
+    "id": "forest-7",
+    "type": "collect-return",
+    "item": "berry",
+    "count": 7,
+    "color": "#ffffff",
+    "positions": [
+      [1570, 960],
+      [1735, 929],
+      [1860, 960],
+      [1920, 850],
+      [2160, 828],
+      [2090, 1020],
+      [2120, 1170]
+    ]
+  },
+  {
+    "id": "forest-8",
+    "type": "collect-return",
+    "item": "moon",
+    "count": 8,
+    "color": "#ffffff",
+    "positions": [
+      [1590, 1090],
+      [1620, 1200],
+      [1760, 1310],
+      [2050, 1280],
+      [2120, 1170],
+      [2090, 1020],
+      [2160, 828],
+      [1860, 960]
+    ]
+  },
+  {
+    "id": "forest-9",
+    "type": "collect-return",
+    "item": "pearl",
+    "count": 9,
+    "color": "#ffffff",
+    "positions": [
+      [1570, 960],
+      [1620, 812],
+      [1700, 680],
+      [2140, 610],
+      [2160, 828],
+      [2090, 1020],
+      [2120, 1170],
+      [2050, 1280],
+      [1760, 1310]
+    ]
+  },
+  {
+    "id": "forest-10",
+    "type": "collect-return",
+    "item": "magic",
+    "count": 10,
+    "color": "#ffffff",
+    "positions": [
+      [1570, 960],
+      [1620, 812],
+      [1700, 680],
+      [1920, 850],
+      [2140, 610],
+      [2160, 828],
+      [2090, 1020],
+      [2050, 1280],
+      [1760, 1310],
+      [1620, 1200]
+    ]
+  }
+]
