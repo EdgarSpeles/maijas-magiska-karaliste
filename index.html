@@ -10,12 +10,49 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon192.png" />
     <title>Maijas maģiskā karaliste</title>
-    <script type="module" crossorigin src="./index-1txSS61B.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-DCDYYD7j.css">
+    <script type="module" crossorigin src="./index-ndKTWmg2.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-BWr20lHa.css">
   </head>
   <body>
     <main id="game-root"></main>
-    <div id="hud">
+    <section id="cover" aria-label="Sākums">
+      <img
+        class="panorama"
+        alt=""
+        src="./welcome.jpg"
+        fetchpriority="high"
+      />
+      <div id="brand">
+        <img class="diadem" alt="" src="./crown.svg" />
+        <h1>Maijas <span>maģiskā karaliste</span></h1>
+        <div class="startButtons">
+          <button id="play" disabled aria-label="Spēlēt">
+            <svg viewBox="0 0 76 76">
+              <path
+                d="M19 13 Q19 5 27 9 L68 33 Q75 38 68 43 L27 67 Q19 71 19 63Z"
+                fill="white"
+              />
+            </svg>
+          </button>
+          <button id="startMap" disabled aria-label="Karalistes karte">
+            <img src="./atlas.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </section>
+    <dialog id="atlas" aria-label="Karalistes karte">
+      <div id="island">
+        <img class="panorama" alt="" src="./kingdom.jpg" />
+      </div>
+      <button id="closeMap" aria-label="Aizvērt karti">×</button>
+      <button id="toCover" aria-label="Sākuma ekrāns">
+        <img src="./crown.svg" alt="" />
+      </button>
+    </dialog>
+    <div id="hud" hidden>
+      <button id="showMap" aria-label="Karalistes karte">
+        <img src="./atlas.svg" alt="" />
+      </button>
       <button id="home" aria-label="Uz pili">
         <img alt="" src="./home.svg" />
       </button>
